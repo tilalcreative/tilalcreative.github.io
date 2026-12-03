@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0b0b10"/>
+  <!-- dune 1 -->
+  <g transform="translate(250,110) scale(2.5)">
+    <path d="M8 84 Q38 22 68 84 Z" fill="#1e6fb8" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.7s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="-18 0" to="0 0" begin="0.2s" dur="0.7s" fill="freeze" additive="sum"/>
+    </path>
+    <path d="M34 84 Q70 -2 106 84 Z" fill="#e6b25a" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.7s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 26" to="0 0" begin="0.7s" dur="0.7s" fill="freeze" additive="sum"/>
+    </path>
+    <path d="M72 84 Q92 40 112 84 Z" fill="#6ea8e1" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.7s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="18 0" to="0 0" begin="1.2s" dur="0.7s" fill="freeze" additive="sum"/>
+    </path>
+  </g>
+  <!-- wordmark -->
+  <text x="400" y="392" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="14" fill="#f4f2ec" opacity="0">TILAL
+    <animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.8s" fill="freeze"/>
+  </text>
+  <!-- gold underline sweep -->
+  <rect x="230" y="414" height="4" width="0" fill="#e6b25a">
+    <animate attributeName="width" from="0" to="340" begin="2.2s" dur="0.8s" fill="freeze"/>
+  </rect>
+  <text x="400" y="456" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="10" fill="#e6b25a" opacity="0">MEDIA PRODUCTION
+    <animate attributeName="opacity" from="0" to="1" begin="2.8s" dur="0.8s" fill="freeze"/>
+  </text>
+  <!-- hold, then gentle pulse loop -->
+  <g>
+    <rect width="800" height="500" fill="#0b0b10" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.25;0" keyTimes="0;0.82;0.9;1" begin="0s" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
