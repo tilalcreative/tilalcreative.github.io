@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0b0b10"/>
+  <!-- line 1 -->
+  <text x="60" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#f4f2ec" opacity="0">YOUR BRAND,
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.26;0.3" begin="0s" dur="10s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="-40 0;-40 0;0 0;0 0" keyTimes="0;0.02;0.08;1" begin="0s" dur="10s" repeatCount="indefinite" additive="sum"/>
+  </text>
+  <!-- line 2 -->
+  <text x="60" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#e6b25a" opacity="0">IN MOTION.
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.28;0.34;0.56;0.6" begin="0s" dur="10s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="40 0;40 0;0 0;0 0" keyTimes="0;0.28;0.36;1" begin="0s" dur="10s" repeatCount="indefinite" additive="sum"/>
+  </text>
+  <!-- line 3: Arabic -->
+  <text x="740" y="330" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="52" font-weight="700" fill="#f4f2ec" opacity="0">بالعربية والإنجليزية.
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.64;0.86;0.9" begin="0s" dur="10s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 24;0 24;0 0;0 0" keyTimes="0;0.58;0.66;1" begin="0s" dur="10s" repeatCount="indefinite" additive="sum"/>
+  </text>
+  <!-- underline sweep -->
+  <rect x="60" y="368" height="5" width="0" fill="#e6b25a">
+    <animate attributeName="width" values="0;0;680;680" keyTimes="0;0.66;0.8;1" begin="0s" dur="10s" repeatCount="indefinite"/>
+  </rect>
+  <!-- signature -->
+  <text x="60" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#a3a0ab" opacity="0">TILAL · KINETIC TYPE SAMPLE
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.8;0.88;1" begin="0s" dur="10s" repeatCount="indefinite"/>
+  </text>
+</svg>
