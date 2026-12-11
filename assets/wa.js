@@ -2,7 +2,7 @@
    To turn it on: put the Tilal business number in TILAL_WA_NUMBER, digits only,
    with country code and no + or spaces (e.g. "201234567890"). Leave it empty and
    nothing renders anywhere on the site. */
-var TILAL_WA_NUMBER = "";
+var TILAL_WA_NUMBER = "201105167605";
 
 (function () {
   if (!TILAL_WA_NUMBER) return;
