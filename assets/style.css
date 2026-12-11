@@ -35,3 +35,20 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;margin-top:64px}
 .foot a:hover{color:var(--ink)}
 .copy{color:#9a9aa4;font-size:13px;margin-top:36px}
 @media(max-width:640px){.nav{flex-direction:column;align-items:flex-start;gap:12px}nav a{margin:0 18px 0 0}.hero{padding:56px 0 40px}}
+
+.card h4.gets{margin:14px 0 6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card ul{margin:0;padding-left:18px}
+.card ul li{font-size:14px;color:var(--dim);margin:3px 0}
+
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.grid-2{grid-template-columns:1fr}}
+
+ul.ticks{margin:14px 0 0;padding-left:20px;max-width:62ch}ul.ticks li{color:var(--dim);font-size:15.5px;margin:6px 0}
+
+[hidden]{display:none !important}
+
+.work-h{margin:44px 0 14px;font-size:20px;letter-spacing:.02em}
+.gallery figcaption{display:block;margin-top:10px;font-size:13px;line-height:1.45;color:#4a4a4a}
+.gallery figcaption b{display:block;color:#111;font-size:14px;font-weight:700}
+.gallery figcaption em{display:block;font-style:normal;margin-top:3px;opacity:.8}
+.tag{display:inline-block;margin:4px 0 0;padding:2px 7px;border:1px solid rgba(160,120,20,.5);color:#8a6a10;background:rgba(212,175,55,.08);border-radius:999px;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
