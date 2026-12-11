@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0b0b10" />
+  
+  <text x="60" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#f4f2ec" opacity="0" transform="translate(0.00,0.00)">YOUR BRAND,
+    </text>
+  
+  <text x="60" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#e6b25a" opacity="0" transform="translate(0.00,0.00)">IN MOTION.
+    </text>
+  
+  <text x="740" y="330" text-anchor="end" font-family="Tahoma, Arial, sans-serif" font-size="52" font-weight="700" fill="#f4f2ec" opacity="1" transform="translate(0.00,0.00)">بالعربية والإنجليزية.
+    </text>
+  
+  <rect x="60" y="368" height="5" width="680" fill="#e6b25a">
+    </rect>
+  
+  <text x="60" y="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#a3a0ab" opacity="0.625">TILAL · KINETIC TYPE SAMPLE
+    </text>
+</svg>
