@@ -78,7 +78,8 @@ p{color:var(--dim);max-width:62ch}
 .strip div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel)}
 .strip b{display:block;color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
 .strip span{font-size:14px;color:var(--dim)}
-@media(max-width:760px){.strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.strip{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.strip{grid-template-columns:1fr 1fr}}
 
 /* footer */
 main{padding-bottom:80px}
