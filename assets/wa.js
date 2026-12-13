@@ -23,7 +23,7 @@ var TILAL_WA_NUMBER = "201105167605";
     "background:#25D366;color:#0b0b0b;font-weight:700;padding:12px 18px;border-radius:999px;" +
     "box-shadow:0 8px 24px rgba(0,0,0,.35);text-decoration:none;font-size:15px;line-height:1}" +
     ".wa-fab:hover{filter:brightness(1.06)}.wa-fab svg{width:20px;height:20px;flex:0 0 20px}" +
-    "@media(max-width:600px){.wa-fab{right:14px;bottom:14px;padding:12px 16px;font-size:14px}}";
+    "@media(max-width:600px){.wa-fab{right:16px;bottom:16px;width:52px;height:52px;padding:0;border-radius:50%;justify-content:center}.wa-fab span{display:none}.wa-fab svg{width:24px;height:24px}body{padding-bottom:88px}}";
   document.head.appendChild(css);
 
   var a = document.createElement("a");
