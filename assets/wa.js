@@ -6,7 +6,8 @@ var TILAL_WA_NUMBER = "201105167605";
 
 (function () {
   if (!TILAL_WA_NUMBER) return;
-  var url = "https://wa.me/" + TILAL_WA_NUMBER;
+  var TILAL_WA_TEXT = "Hello Tilal Creative, I would like to know more about your services.";
+  var url = "https://wa.me/" + TILAL_WA_NUMBER + "?text=" + encodeURIComponent(TILAL_WA_TEXT);
 
   // Inline links: any <a data-wa> gets the number as its href.
   document.querySelectorAll("a[data-wa]").forEach(function (a) {
